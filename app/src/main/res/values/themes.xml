@@ -1,0 +1,22 @@
+<resources>
+    <style name="Base.Theme.ConcertX" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.ConcertX" parent="Base.Theme.ConcertX" />
+
+    <!-- <style name="Theme.ConcertX" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondaryContainer">@color/primary_light</item>
+        <item name="colorOnSecondaryContainer">@color/primary</item>
+        <item name="colorSurfaceContainer">@color/white</item>
+
+        <item name="android:colorBackground">@color/bg_light</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/primary_light</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorOutlineVariant">@color/border_gray</item>
+        <item name="colorError">@color/red_error</item>
+    </style> -->
+</resources>

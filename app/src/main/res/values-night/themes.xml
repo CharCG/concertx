@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.ConcertX" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.ConcertX" parent="Base.Theme.ConcertX" />
+</resources>
